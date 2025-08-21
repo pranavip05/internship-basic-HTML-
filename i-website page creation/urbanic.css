@@ -1,0 +1,103 @@
+*{
+    font-family: "Poppins", serif;
+}
+.first-row{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(231, 230, 230);
+    padding: 20px 100px;
+    color: orange;
+}
+.call-section{
+    display: flex;
+    gap: 20px;
+}
+.mail-section{
+    display: flex;
+    gap: 20px;
+}
+.first-row p{
+    margin: 0px;
+}
+.second-row{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 100px;
+    
+}
+.menu-item{
+    display: flex;
+    gap: 20px;
+}
+.menu-item li{
+    list-style: none;
+    padding: 10px;
+}
+.logo h1{
+    font-size: 40px;
+    margin: 4px;
+    color: orange;
+}
+.home{
+    background-color: orange;
+    padding: 10px;
+}
+.third-row{
+    background-image: url(smart-city-img.jpg);
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.third-row h1{
+    color: white;
+}
+.third-row p{
+    color: white;
+    text-align: center;
+    
+}
+button{
+    color: black;
+    background-color: whitesmoke;
+    padding: 7px;
+    border: none;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+}
+button:hover{
+    background-color: orange;
+}
+.fourth-row{
+    text-align: center;
+}
+.fourth-row h2{
+    color: orange;
+}
+.cards-layout{
+    display: flex;
+    gap: 20PX;
+    padding: 20px 100px;
+}
+.cards-layout .cards{
+    width: 33.33%;
+}
+.card-head{
+    display: flex;
+    gap: 20px;
+}
+.card-head h4{
+    margin: 0px;
+}
+.card-head i{
+   background-color: black;
+   padding: 10px;
+   color: white;
+}
+.cards-layout .cards button{
+    background-color: whitesmoke;
+    border: 1px solid black;
+}
+.cards-layout .cards button:hover{
+    background-color:orange;
+}

@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <title>position task-2</title>
+        <style>
+            .box{
+                
+                height: 300px;
+                margin: 150px;
+                border: 2px solid oldlace;
+                animation: color-changer 3s infinite;
+            }
+            @keyframes color-changer{
+                0%{
+                    background-color: blue;
+                }
+                25%{
+                    background-color: aqua;
+                }
+                50%{
+                    background-color: skyblue;
+                    border: 15px solid palevioletred;
+                }
+                75%{
+                    background-color: lightgreen;
+                }
+                100%{
+                    background-color: greenyellow;
+                    /* border: 10px solid brown; */
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="box"></div>
+    </body>
+</html>

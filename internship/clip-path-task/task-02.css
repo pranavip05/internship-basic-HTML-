@@ -1,0 +1,121 @@
+.parallelogram-1{
+    height: 200px;
+    clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.parallelogram-2{
+    height: 200px;
+    clip-path: polygon(23% 0, 77% 0, 100% 100%, 0 100%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.parallelogram-3{
+    height: 200px;
+    clip-path: polygon(0 19%, 76% 0, 100% 61%, 0% 100%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.parallelogram-4{
+    height: 200px;
+    clip-path: polygon(0 19%, 100% 25%, 55% 100%, 0% 100%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.parallelogram-5{
+    height: 200px;
+    clip-path: polygon(29% 36%, 100% 25%, 100% 100%, 0% 100%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.parallelogram-6{
+    height: 200px;
+    clip-path: polygon(29% 36%, 100% 25%, 68% 69%, 0% 100%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.parallelogram-7{
+    height: 200px;
+    clip-path: polygon(25% 0, 59% 0, 100% 46%, 0 72%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.parallelogram-8{
+    height: 200px;
+    clip-path: polygon(50% 0, 100% 0, 50% 100%, 0 48%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.parallelogram-9{
+    height: 200px;
+    clip-path: polygon(50% 0, 100% 0, 100% 100%, 86% 76%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.parallelogram-10{
+    height: 200px;
+    clip-path: polygon(21% 43%, 18% 0, 100% 100%, 0 100%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.rhombus-1{
+    height: 200px;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.rhombus-2{
+    height: 200px;
+    clip-path: polygon(11% 0, 100% 48%, 68% 99%, 10% 100%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.rhombus-3{
+    height: 200px;
+    clip-path: polygon(11% 0, 100% 48%, 38% 60%, 10% 100%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.rhombus-4{
+    height: 200px;
+    clip-path: polygon(0 0, 73% 16%, 100% 100%, 0 69%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.rhombus-5{
+    height: 200px;
+    clip-path: polygon(0 0, 100% 24%, 100% 100%, 0 69%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.rhombus-6{
+    height: 200px;
+    clip-path: polygon(100% 0, 80% 58%, 100% 100%, 0 100%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.rhombus-7{
+    height: 200px;
+    clip-path: polygon(28% 0, 74% 0, 100% 100%, 0 100%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.rhombus-8{
+    height: 200px;
+    clip-path: polygon(28% 0, 74% 0, 100% 36%, 0 100%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.rhombus-9{
+    height: 200px;
+    clip-path: polygon(0 0, 100% 0, 46% 57%, 0 100%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.rhombus-10{
+    height: 200px;
+    clip-path: polygon(0 0, 100% 0, 100% 28%, 0 100%);
+    margin-left: 20px;
+    margin-top: 20px;
+}

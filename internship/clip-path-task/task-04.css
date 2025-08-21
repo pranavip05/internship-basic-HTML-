@@ -1,0 +1,121 @@
+.heptagon-1{
+    height: 200px;
+    clip-path: polygon(50% 0%, 90% 20%, 100% 60%, 75% 100%, 25% 100%, 0% 60%, 10% 20%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.heptagon-2{
+    height: 200px;
+    clip-path: polygon(50% 0%, 90% 20%, 100% 60%, 75% 100%, 25% 100%, 25% 60%, 10% 20%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.heptagon-3{
+    height: 200px;
+    clip-path: polygon(50% 0%, 90% 20%, 56% 53%, 75% 100%, 25% 100%, 0% 60%, 10% 20%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.heptagon-4{
+    height: 200px;
+    clip-path: polygon(50% 0%, 90% 20%, 100% 57%, 75% 100%, 25% 100%, 0% 60%, 44% 41%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.heptagon-5{
+    height: 200px;
+    clip-path: polygon(50% 0%, 90% 20%, 100% 57%, 75% 100%, 28% 40%, 0% 60%, 8% 18%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.heptagon-6{
+    height: 200px;
+    clip-path: polygon(50% 0%, 51% 48%, 100% 49%, 78% 100%, 23% 100%, 0% 60%, 8% 18%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.heptagon-7{
+    height: 200px;
+    clip-path: polygon(50% 0%, 89% 16%, 100% 56%, 57% 54%, 37% 93%, 0% 60%, 8% 18%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.heptagon-8{
+    height: 200px;
+    clip-path: polygon(21% 0, 64% 21%, 100% 56%, 82% 83%, 37% 93%, 0% 60%, 30% 50%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.heptagon-9{
+    height: 200px;
+    clip-path: polygon(21% 0, 78% 0, 100% 56%, 73% 57%, 75% 100%, 0% 60%, 30% 50%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.heptagon-10{
+    height: 200px;
+    clip-path: polygon(21% 0, 78% 0, 100% 56%, 66% 100%, 4% 100%, 0% 60%, 30% 50%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.octagon-1{
+    height: 200px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.octagon-2{
+    height: 200px;
+    clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 53% 54%, 30% 100%, 0% 70%, 0% 30%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.octagon-3{
+    height: 200px;
+    clip-path: polygon(30% 0%, 70% 0%, 57% 43%, 100% 70%, 69% 100%, 30% 100%, 0% 70%, 0% 30%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.octagon-4{
+    height: 200px;
+    clip-path: polygon(46% 38%, 70% 0%, 100% 29%, 100% 70%, 69% 100%, 30% 100%, 0% 70%, 0% 30%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.octagon-5{
+    height: 200px;
+    clip-path: polygon(26% 0, 70% 0%, 100% 29%, 100% 70%, 69% 100%, 30% 100%, 38% 51%, 0% 30%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.octagon-6{
+    height: 200px;
+    clip-path: polygon(26% 0, 50% 0%, 100% 29%, 50% 70%, 69% 100%, 30% 70%, 38% 51%, 0% 30%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.octagon-7{
+    height: 200px;
+    clip-path:  polygon(43% 53%, 34% 14%, 100% 29%, 100% 70%, 69% 100%, 30% 100%, 0 76%, 0% 30%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.octagon-8{
+    height: 200px;
+    clip-path: polygon(26% 0, 70% 0%, 100% 23%, 50% 70%, 69% 100%, 30% 70%, 38% 56%, 0% 30%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.octagon-9{
+    height: 200px;
+    clip-path:polygon(26% 0, 50% 0%, 100% 29%, 50% 100%, 69% 10%, 30% 70%, 38% 51%, 0% 30%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.octagon-10{
+    height: 200px;
+    clip-path: polygon(0 0, 34% 14%, 100% 29%, 100% 70%, 53% 49%, 30% 100%, 0 76%, 0% 30%);
+    margin-left: 20px;
+    margin-top: 20px;
+}
